@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Countdown Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="countdown-page">
+    <h1 id="heading-text">We are Coming Soon!</h1>
+
+    <form id="target-form" class="target-form" aria-label="Set launch date and time">
+      <label for="launch-datetime">Launch Date &amp; Time</label>
+      <div class="target-controls">
+        <input id="launch-datetime" type="datetime-local" required>
+        <button id="set-launch-btn" type="submit">Set Launch</button>
+      </div>
+      <div class="quick-select" aria-label="Quick launch date options">
+        <button type="button" class="quick-btn" data-quick-offset="1d">+1 day</button>
+        <button type="button" class="quick-btn" data-quick-offset="1w">+1 week</button>
+        <button type="button" class="quick-btn" data-quick-offset="1m">+1 month</button>
+      </div>
+      <p id="target-status" class="target-status" aria-live="polite"></p>
+    </form>
+
+    <section class="countdown-card" aria-label="Countdown timer">
+      <article class="time-box">
+        <p id="days" class="time-value">00</p>
+        <p class="time-label">DAYS</p>
+      </article>
+
+      <article class="time-box">
+        <p id="hours" class="time-value">00</p>
+        <p class="time-label">HOURS</p>
+      </article>
+
+      <article class="time-box">
+        <p id="minutes" class="time-value">00</p>
+        <p class="time-label">MINS</p>
+      </article>
+
+      <article class="time-box">
+        <p id="seconds" class="time-value">00</p>
+        <p class="time-label">SECS</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
